@@ -34,8 +34,4 @@ pnpm dev
 
 ## Deployment
 
-CodeDeck is deployed using [Vercel](https://vercel.com).
-
-## License
-
-MIT
+CodeDeck is deployed using [Vercel](https://code-deck-mauve.vercel.app/).
