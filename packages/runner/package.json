@@ -1,0 +1,17 @@
+{
+  "name": "@js-playground/runner",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@js-playground/compiler": "workspace:*",
+    "@js-playground/interpreter": "workspace:*",
+    "@js-playground/runtime": "workspace:*",
+    "@js-playground/scheduler": "workspace:*",
+    "@js-playground/shared": "workspace:*"
+  }
+}

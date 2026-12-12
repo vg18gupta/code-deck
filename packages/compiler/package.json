@@ -1,0 +1,14 @@
+{
+  "name": "@js-playground/compiler",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@js-playground/shared": "workspace:*",
+    "sucrase": "^3.35.1"
+  }
+}
